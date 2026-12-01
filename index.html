@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>25 pensieri da avere sempre con te</title>
+  <meta name="description" content="Un calendario dell’Avvento dedicato all’architettura, dal 1° al 25 dicembre.">
+  <meta property="og:title" content="25 pensieri da avere sempre con te">
+  <meta property="og:description" content="Un calendario dell’Avvento dedicato all’architettura.">
+  <meta property="og:type" content="website">
+  <meta name="theme-color" content="#f1ede5">
+  <link rel="icon" href="assets/img/icona.png">
+  <link rel="apple-touch-icon" href="assets/img/icona.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="luce" aria-hidden="true"></div>
+
+  <header class="testata">
+    <h1><span>25 pensieri</span> <span>da avere</span> <span>sempre con te</span></h1>
+    <div class="margine">
+      <p class="sottotitolo">Il calendario di dicembre</p>
+      <p class="stato" id="stato"></p>
+    </div>
+    <div class="quota">
+      <span class="quota-linea" aria-hidden="true"><i id="quota-piena"></i></span>
+      <span class="conteggio"><span id="aperti">0</span> / 25<span class="solo-lettori"> biscotti aperti</span></span>
+    </div>
+  </header>
+
+  <main id="calendario" aria-label="I 25 biscotti della fortuna"></main>
+
+  <footer><p>Un nuovo biscotto a ogni mezzanotte, dal 1° al 25 dicembre.</p></footer>
+
+  <noscript><p class="senza-js">Per aprire i biscotti serve JavaScript.</p></noscript>
+  <canvas id="particelle" aria-hidden="true"></canvas>
+  <p class="solo-lettori" id="annuncio" aria-live="polite"></p>
+
+  <script src="dati.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
